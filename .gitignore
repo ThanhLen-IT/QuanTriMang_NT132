@@ -1,0 +1,20 @@
+# --- Cisco Packet Tracer ---
+*.dmp                  # File dump khi phần mềm bị crash
+*.log                  # File ghi nhật ký lỗi
+*.pki                  # File liên quan đến Extensions API (thường không cần thiết)
+# Lưu ý: GIỮ LẠI các file .pkt, .pka, .pkz (đây là file bài làm)
+
+# --- Windows & System files ---
+[Dd]esktop.ini
+Thumbs.db
+.DS_Store
+$RECYCLE.BIN/
+
+# --- IDE & Text Editor (Nếu bạn dùng VS Code để viết Note/Markdown) ---
+.vscode/
+*.swp
+*~
+
+# --- Backup/Temporary files ---
+*.bak
+*.tmp
